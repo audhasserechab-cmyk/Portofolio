@@ -1,0 +1,56 @@
+.gallery-app {
+  position: relative;
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+  background: #161311;
+}
+
+.gallery-overlay {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 28px;
+  font-family: system-ui, "Segoe UI", Roboto, sans-serif;
+}
+
+.gallery-title {
+  color: #f4ead9;
+  font-size: 1.4rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  text-shadow: 0 2px 12px rgba(0, 0, 0, 0.6);
+}
+
+.gallery-nav {
+  pointer-events: auto;
+  display: flex;
+  gap: 10px;
+  align-self: flex-start;
+}
+
+.gallery-nav button {
+  background: rgba(22, 19, 17, 0.55);
+  border: 1px solid rgba(244, 234, 217, 0.25);
+  color: #f4ead9;
+  padding: 10px 18px;
+  border-radius: 999px;
+  font-size: 0.85rem;
+  letter-spacing: 0.03em;
+  cursor: pointer;
+  backdrop-filter: blur(6px);
+  transition: background 0.2s, border-color 0.2s;
+}
+
+.gallery-nav button:hover {
+  border-color: rgba(244, 234, 217, 0.6);
+}
+
+.gallery-nav button.active {
+  background: #ff9c5c;
+  color: #201814;
+  border-color: transparent;
+}
